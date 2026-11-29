@@ -172,3 +172,19 @@
 15952|T|3rd|12:24|Michael Kesslering|5|Luke Reimer/Adam Durham|
 15952|T|3rd|4:45|Mike Leibel|9||
 15952|O|3rd|2:09|Steve Holford|12|Russell Wazney/Jordan Moe|
+15969|T|1st|18:43|Jeff Wright|3|Adam Durham/Mike Leibel|
+15969|O|1st|15:49|Jordan Cassley|8|Dylan Wittinger|
+15969|T|1st|14:26|Kyle Haugrud|7|Lee Brown|
+15969|O|1st|6:17|Dylan Wittinger|7|Adam Timmer|PPG
+15969|T|1st|3:41|Kyle Haugrud|8|Adam Lamoureux/Drew Anholt|
+15969|T|1st|1:29|Drew Anholt|3|Kyle Haugrud/Jeff Wright|
+15969|T|2nd|18:24|Paul Sonntag|1|Taylor Anderson/Jeff Wright|
+15969|O|2nd|18:03|Lucas D'Arsie|7|Adam Timmer/Simon Leclerc|
+15969|T|2nd|13:29|Taylor Anderson|9|Adam Durham/Kyle Haugrud|
+15969|T|2nd|12:03|Paul Sonntag|2|Taylor Anderson|SHG
+15969|O|2nd|5:07|Ken Terpstra|8|Simon Leclerc/Matthew Yuhasz|
+15969|O|3rd|12:53|Ken Terpstra|9|Lucas D'Arsie/Matthew Yuhasz|
+15969|T|3rd|11:14|Kyle Haugrud|9|Drew Anholt/Adam Lamoureux|
+15969|T|3rd|8:56|Drew Anholt|4|Mike Leibel/Adam Lamoureux|
+15969|T|3rd|5:10|Mike Leibel|10|Paul Sonntag/Taylor Anderson|
+15969|T|3rd|2:30|Mike Leibel|11||

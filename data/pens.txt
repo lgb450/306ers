@@ -39,3 +39,7 @@
 15952|3rd|9:14|Adam Lamoureux|Roughing|2:00
 15952|3rd|0:01|Cody Cross|Roughing|2:00
 15952|3rd|0:01|Lee Brown|Roughing|2:00
+15969|1st|7:13|Lee Brown|Hooking|2:00
+15969|2nd|12:50|Adam Durham|Holding the Stick|2:00
+15969|2nd|7:29|Drew Anholt|Tripping|2:00
+15969|2nd|0:15|Drew Anholt|Interference|2:00
