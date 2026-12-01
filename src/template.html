@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>306ers Hockey</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,__FAVICON__">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -11,16 +12,16 @@
 /* Layout idea: a game-sheet. Big condensed numerals, ruled rows, one goal-light red accent, one blue for magnitude. */
 :root{
   /* Logo palette: wheat green #087838 and gold #F8C008 */
-  --bg:#f3f7f3; --surface:#ffffff; --ink:#0f2418; --muted:#586a5f; --line:#d8e3da;
+  --bg:#f3f7f3; --hdr:#ffffff; --surface:#ffffff; --ink:#0f2418; --muted:#586a5f; --line:#d8e3da;
   --brand:#087838; --accent:#f8c008; --heat:#087838; --good:#0b8a42; --mid:#f8c008; --bad:#d6453b; --them:#8a9a90;
   --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif; --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#08130d; --surface:#0f1f16; --ink:#e8f1ea; --muted:#9bb0a2; --line:#21392b;
+  --bg:#08130d; --hdr:#f4f8f2; --surface:#0f1f16; --ink:#e8f1ea; --muted:#9bb0a2; --line:#21392b;
   --brand:#0a5a2b; --accent:#f8c008; --heat:#3fbf74; --good:#3fbf74; --mid:#e6b422; --bad:#ff7a70; --them:#7f9487; color-scheme:dark;}}
 :root[data-theme="dark"]{
-  --bg:#08130d; --surface:#0f1f16; --ink:#e8f1ea; --muted:#9bb0a2; --line:#21392b;
+  --bg:#08130d; --hdr:#f4f8f2; --surface:#0f1f16; --ink:#e8f1ea; --muted:#9bb0a2; --line:#21392b;
   --brand:#0a5a2b; --accent:#f8c008; --heat:#3fbf74; --good:#3fbf74; --mid:#e6b422; --bad:#ff7a70; --them:#7f9487; color-scheme:dark;}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -30,10 +31,11 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:.01em;margin:
 h2{font-size:1.9rem;line-height:1.1}
 h3{font-size:1.2rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-header.top{background:var(--brand);color:#fff;border-bottom:5px solid var(--accent)}
-.top .wrap{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;padding-top:20px;padding-bottom:16px}
-.brand{font-family:var(--display);font-weight:700;font-size:3.4rem;line-height:.9;letter-spacing:.01em}
-.brand small{display:block;font-size:1rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:6px}
+header.top{--ink:#0f2418;--muted:#586a5f;background:var(--hdr);color:var(--ink);border-bottom:5px solid var(--brand)}
+.top .wrap{display:flex;gap:12px 28px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.brand img{height:92px;width:auto;display:block}
+.brand small{display:block;font-family:var(--display);font-size:1rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);max-width:19em;line-height:1.25}
 .rec{display:flex;gap:22px;flex-wrap:wrap}
 .rec div{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;opacity:.95}
 .rec b{display:block;font-size:2.1rem;letter-spacing:0;line-height:1;font-weight:700}
@@ -86,6 +88,8 @@ td.num{font-family:var(--display);font-size:1.1rem}
 .boxes i{display:block;width:10px;height:18px;border-radius:2px;background:var(--surface);border:1px solid var(--line)}
 .boxes i.b1{background:var(--mid);border-color:var(--mid)}
 .boxes i.b2{background:var(--good);border-color:var(--good)}
+.boxes i.hat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect x='.6' y='7.2' width='8.8' height='1.8' rx='.7' fill='%23111'/%3E%3Crect x='2.4' y='1.6' width='5.2' height='6' rx='.6' fill='%23111'/%3E%3Crect x='2.4' y='5.4' width='5.2' height='1.2' fill='%23f8c008'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center 70%;background-size:9px 9px}
+.sw.hat{background:var(--good) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect x='.6' y='7.2' width='8.8' height='1.8' rx='.7' fill='%23111'/%3E%3Crect x='2.4' y='1.6' width='5.2' height='6' rx='.6' fill='%23111'/%3E%3Crect x='2.4' y='5.4' width='5.2' height='1.2' fill='%23f8c008'/%3E%3C/svg%3E") center/10px 10px no-repeat}
 .sw.b0{background:var(--surface);border:1px solid var(--line)} .sw.b1{background:var(--mid)} .sw.b2{background:var(--good)}
 td.sc{font-family:var(--display);font-size:1.1rem}
 h3 a.jump{color:inherit;text-decoration:none;border-bottom:2px solid var(--accent)}
@@ -143,7 +147,7 @@ details summary{cursor:pointer;font-weight:600;color:var(--heat);padding:4px 0}
 .sub{color:var(--muted);font-weight:400}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padding:18px 0 40px}
 @media (max-width:560px){
-  .brand{font-size:2.6rem}
+  .brand img{height:68px}
   .bar{grid-template-columns:110px 1fr 36px}
   .matrix .rowh{min-width:118px;font-size:.8rem}
 }
@@ -152,7 +156,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand">306ers<small id="sub"></small></div>
+  <div class="brand"><img src="data:image/png;base64,__LOGO__" alt="306ers" width="128" height="92"><small id="sub"></small></div>
   <div class="rec" id="rec"></div>
 </div></header>
 <nav class="tabs" aria-label="Sections"><div class="wrap" id="tabs"></div></nav>
@@ -194,6 +198,9 @@ var noSum = played.filter(function(s){return sumNs.indexOf(s.n)<0});
   $('#nosum').textContent=noSum.length?(noSum.length===1?'Game '+noSum[0].n+' (a '+noSum[0].gf+'-'+noSum[0].ga+' '+(noSum[0].res==='W'?'win':'loss')+(noSum[0].ha==='H'?' vs ':' at ')+noSum[0].opp+') has no game summary, so it appears in the record and schedule but not in the goal-by-goal analysis.'
     :noSum.length+' games have no game summary, so they appear in the record and schedule but not in the goal-by-goal analysis.'):'';
  })();
+function pct(a,b){return b?(100*a/b).toFixed(1)+'%':'n/a'}
+function mmss(s){return Math.floor(s/60)+':'+('0'+Math.round(s%60)).slice(-2)}
+function short(n){var p=n.split(' '); return p.length>1?p[0]+' '+p[p.length-1].charAt(0)+'.':n}
 function plural(n,w){return n+' '+(n===1?w:w+(/s$/.test(w)?'es':'s'))}
 var W = played.filter(function(s){return s.res==='W'}).length, L = played.length-W;
 var GF = played.reduce(function(a,s){return a+s.gf},0), GA = played.reduce(function(a,s){return a+s.ga},0);
@@ -251,7 +258,7 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
     '<div class="card"><h3><a class="jump" href="#player-stats" data-sort="a">Assists</a></h3>'+list(top('a',5),'a')+'</div>'+
    '</div>'+
    '<div class="grid g2" style="margin-top:16px">'+
-    '<div class="card"><h3>Hot right now</h3><p class="sub" style="margin:0 0 8px">Points over the last five games with a game summary.</p><ol class="rank">'+
+    '<div class="card"><h3>So hot right now 🔥</h3><p class="sub" style="margin:0 0 8px">Points over the last five games with a game summary.</p><ol class="rank">'+
       hot.map(function(p){return '<li><span>'+esc(p.name)+' <span class="sub">'+p.by.slice(-5).join(' · ')+'</span></span><span class="n">'+p.last5+'</span></li>'}).join('')+'</ol></div>'+
     '<div class="card"><h3>Season awards</h3><ul class="plain">'+awards.map(function(a){return '<li style="padding:6px 0;border-top:1px solid var(--line)"><b>'+a[0]+'</b> '+a[1]+'</li>'}).join('')+'</ul></div>'+
    '</div>';
@@ -263,32 +270,34 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
     if(!played.length) return 'No games played yet.';
     return plural(w,'win')+' and '+plural(l,'loss')+' through '+plural(played.length,'game')+'. '+plural(bigW,'win')+' by three goals or more, and '+plural(close,'game')+' decided by a single goal.'}
   function buildAwards(){
-    var A=[]; var s=function(k){return P.slice().sort(function(a,b){return b[k]-a[k]})};
-    var g=s('g')[0], a=s('a')[0], p=s('pts')[0];
-    A.push(['Sniper',esc(g.name)+', '+g.g+' goals']);
-    A.push(['Playmaker',esc(a.name)+', '+a.a+' assists']);
-    A.push(['Points leader',esc(p.name)+', '+p.pts+' points in '+p.gp+' games']);
-    var eff=P.filter(function(x){return x.gp>=4}).slice().sort(function(x,y){return y.g/y.gp-x.g/x.gp})[0];
-    A.push(['Goals per game (4+ GP)',esc(eff.name)+', '+(eff.g/eff.gp).toFixed(2)]);
-    var maxp=Math.max.apply(null,P.map(function(x){return x.pim})); var pb=P.filter(function(x){return x.pim===maxp});
-    A.push(['Penalty box regulars',pb.map(function(x){return esc(x.name)}).join(', ')+' ('+maxp+' PIM each)']);
-    A.push(['Hat tricks','We have '+D.hat.T.length+'; opponents have '+D.hat.O.length+' against us']);
+    var A=[];
+    function join(n){return n.length<2?n.join(''):n.slice(0,-1).join(', ')+' and '+n[n.length-1]}
+    function leaders(list,val){var best=-Infinity; list.forEach(function(x){var v=val(x); if(v>best+1e-9)best=v});
+      return {best:best,who:list.filter(function(x){return Math.abs(val(x)-best)<1e-9})}}
+    function award(title,list,val,fmt){var L=leaders(list,val); if(!L.who.length||L.best<=0)return;
+      var names=join(L.who.map(function(x){return esc(x.name)})); A.push([title+':',names+', '+fmt(L.best,L.who)+(L.who.length>1?' each':'')])}
+    award('Pabst Blue Trophy',P,function(x){return x.pts},function(v,w){return v+' point'+(v===1?'':'s')+(w.length===1?' in '+w[0].gp+' games':'')});
+    award('Soaring Eagles Trophy',P,function(x){return x.g},function(v){return v+' goal'+(v===1?'':'s')});
+    award('Lady Herbert Trophy',P,function(x){return x.pim},function(v){return v+' penalty minutes'});
+    award('Apple Picker',P,function(x){return x.a},function(v){return v+' assist'+(v===1?'':'s')});
+    award('Least Likely to Pass',P.filter(function(x){return x.gp>=4}),function(x){return x.g/x.gp},function(v){return v.toFixed(2)+' goals per game (4+ GP)'});
+    award('Phil Kessel Award',D.players.filter(function(x){return x.gp>0}),function(x){return x.gp},function(v){return v+' games played'});
     return A}
 })();
 
 /* ---------- PLAYER STATS ---------- */
 (function(){
-  var cols=[['name','Player','l'],['gp','GP'],['g','G'],['a','A'],['pts','PTS'],['ppg','P/GP'],['pp','PP'],['sh','SH'],['pim','PIM'],['last5','L5'],['games','By game']];
+  var cols=[['name','Player','l'],['gp','GP'],['g','G'],['a','A'],['pts','PTS'],['ppg','P/GP'],['pp','PP'],['sh','SH'],['pim','PIM'],['gwg','GWG'],['goa','Go-ahead'],['tie','Tying'],['last5','L5'],['games','By game']];
   var rows=P.map(function(p){var o=Object.assign({},p);o.ppg=p.gp?p.pts/p.gp:0;return o});
   var skaters=rows.filter(function(p){return goalieNames.indexOf(p.name)<0&&p.gp>0});
-  var range={}; ['g','a','pts','ppg','pp','sh','pim','last5'].forEach(function(k){var v=skaters.map(function(p){return p[k]});range[k]=[Math.min.apply(null,v),Math.max.apply(null,v)]});
+  var range={}; ['g','a','pts','ppg','pp','sh','pim','gwg','goa','tie','last5'].forEach(function(k){var v=skaters.map(function(p){return p[k]});range[k]=[Math.min.apply(null,v),Math.max.apply(null,v)]});
   /* Green = best on the team, red = lowest. PIM runs the other way (fewer is better). PP and SH only turn green when above 0. */
   function shade(k,v,isG){
     if(isG||!range[k])return '';
     var lo=range[k][0],hi=range[k][1]; if(hi===lo)return '';
     var t=(v-lo)/(hi-lo);
     if(k==='pim')t=1-t;
-    if(k==='pp'||k==='sh')return v>0?' style="background:color-mix(in srgb,var(--good) '+Math.round(22+38*t)+'%,var(--surface))"':'';
+    if(k==='pp'||k==='sh'||k==='gwg'||k==='goa'||k==='tie')return v>0?' style="background:color-mix(in srgb,var(--good) '+Math.round(22+38*t)+'%,var(--surface))"':'';
     var c=t>=0.5?'var(--good)':'var(--bad)', s=Math.abs(t-0.5)*2;
     return ' style="background:color-mix(in srgb,'+c+' '+Math.round(s*58)+'%,var(--surface))"'}
   var key='pts',dir=-1;
@@ -303,20 +312,20 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
       return '<th class="'+(c[2]||'')+'"'+s+'><button data-k="'+c[0]+'">'+c[1]+'</button></th>'}).join('')+'</tr>';
     var body=sorted.map(function(p){
       var isG=goalieNames.indexOf(p.name)>=0;
-      var boxes='<span class="boxes">'+p.by.map(function(v,i){var c=v>=3?'b2':(v>=1?'b1':'b0');
-        return '<i class="'+c+'" data-tip="Game '+D.doneNs[i]+' vs '+esc(sched(D.doneNs[i]).opp)+': '+v+' pt'+(v===1?'':'s')+'"></i>'}).join('')+'</span>';
+      var boxes='<span class="boxes">'+p.by.map(function(v,i){var c=v>=3?'b2':(v>=1?'b1':'b0'), hat=(p.gby&&p.gby[i]>=3);
+        return '<i class="'+c+(hat?' hat':'')+'" data-tip="Game '+D.doneNs[i]+' vs '+esc(sched(D.doneNs[i]).opp)+': '+v+' pt'+(v===1?'':'s')+(hat?' (hat trick)':'')+'"></i>'}).join('')+'</span>';
       return '<tr><td class="pl">'+esc(p.name)+(isG?'<span class="tag">G</span>':'')+'</td><td>'+p.gp+'</td>'+
         td('g',p.g,p.g,isG,'num')+td('a',p.a,p.a,isG,'num')+td('pts',p.pts,'<b>'+p.pts+'</b>',isG,'num')+td('ppg',p.ppg,p.ppg.toFixed(2),isG)+
-        td('pp',p.pp,p.pp,isG)+td('sh',p.sh,p.sh,isG)+td('pim',p.pim,p.pim,isG)+td('last5',p.last5,p.last5,isG,'num')+'<td class="l">'+boxes+'</td></tr>'}).join('');
+        td('pp',p.pp,p.pp,isG)+td('sh',p.sh,p.sh,isG)+td('pim',p.pim,p.pim,isG)+td('gwg',p.gwg,p.gwg,isG)+td('goa',p.goa,p.goa,isG)+td('tie',p.tie,p.tie,isG)+td('last5',p.last5,p.last5,isG,'num')+'<td class="l">'+boxes+'</td></tr>'}).join('');
     $('#ptable').innerHTML='<thead>'+head+'</thead><tbody>'+body+'</tbody>';
   }
   D.setSort=function(k){key=k;dir=(k==='name')?1:-1;draw()};
   var gl=D.goalies.map(function(g){return '<tr><td class="pl">'+esc(g.name)+'</td><td>'+g.gp+'</td><td>'+g.w+'</td><td>'+g.l+'</td><td>'+g.t+'</td><td>'+g.ga+'</td><td class="num">'+g.gaa.toFixed(2)+'</td><td>'+g.so+'</td></tr>'}).join('');
   $('#v-player-stats').innerHTML='<h2>Player Stats</h2><p class="lede">Click a column heading to sort.</p>'+
    '<div class="legend"><span><i class="sw" style="background:var(--good)"></i>Best on the team</span><span><i class="sw" style="background:var(--bad)"></i>Lowest on the team</span><span class="sub">PIM is reversed: fewer minutes is green.</span></div>'+
-   '<div class="legend"><b>By game</b><span><i class="sw b0"></i>0 points or no data</span><span><i class="sw b1"></i>1 or 2 points</span><span><i class="sw b2"></i>3 or more points</span></div>'+
+   '<div class="legend"><b>By game</b><span><i class="sw b0"></i>0 points or no data</span><span><i class="sw b1"></i>1 or 2 points</span><span><i class="sw b2"></i>3 or more points</span><span><i class="sw hat"></i>Hat trick (3 or more goals)</span></div>'+
    '<div class="tablewrap"><table id="ptable"></table></div>'+
-   '<p class="note">By game shows each of the '+nSum+' games with a summary, oldest on the left. P/GP is points per game played. PP and SH are power-play and shorthanded goals, and turn green when above zero. L5 is points over the last five games with a summary. Goalies appear in the skater table only if they have points.</p>'+
+   '<p class="note">By game shows each of the '+nSum+' games with a summary, oldest on the left. P/GP is points per game played. PP and SH are power-play and shorthanded goals. GWG is game-winning goals (the goal that put the winning team ahead for good), Go-ahead is goals that put us in front, and Tying is goals that tied the game. All five turn green when above zero. L5 is points over the last five games with a summary. Goalies appear in the skater table only if they have points.</p>'+
    '<h3 style="margin:24px 0 8px">Goalies</h3><div class="tablewrap"><table><thead><tr><th>Goalie</th><th>GP</th><th>W</th><th>L</th><th>T</th><th>GA</th><th>GAA</th><th>SO</th></tr></thead><tbody>'+gl+'</tbody></table></div>';
   $('#v-player-stats').addEventListener('click',function(e){var b=e.target.closest('th button'); if(!b)return;
     var k=b.getAttribute('data-k'); if(k===key)dir=-dir; else{key=k;dir=(k==='name')?1:-1} draw()});
@@ -364,8 +373,14 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
    '<div class="tablewrap"><table class="matrix" id="mx"></table></div>'+
    '<p class="note">Players are listed A to Z by first name on both sides. Hover or tap a square to see the exact count. The matrix only counts goals: a good pass that did not end in a goal does not show up. Covers the '+nSum+' games with a summary.</p>'+
    '<div class="grid g2" style="margin-top:20px">'+
-    '<div class="card"><h3>Best connections</h3><p class="sub" style="margin:0 0 8px">Goals where both players were on the scoresheet together, as scorer or either assist.</p><ol class="rank">'+links.map(function(l){return '<li><span>'+esc(l.p[0])+' &amp; '+esc(l.p[1])+'</span><span class="n">'+l.n+'</span></li>'}).join('')+'</ol></div>'+
-    '<div class="card"><h3>Repeat trios</h3><p class="sub" style="margin:0 0 8px">The same three players on one goal.</p><ol class="rank">'+D.trios.slice(0,6).map(function(t){return '<li><span>'+t.p.map(esc).join(', ')+'</span><span class="n">'+t.n+'</span></li>'}).join('')+'</ol><p class="note">Good candidates to keep together, though goals are a small sample.</p></div>'+
+    '<div class="card"><h3>Top duos</h3><p class="sub" style="margin:0 0 8px">Goals where both players were on the scoresheet together, as scorer or assist, and who set up whom.</p>'+
+      '<div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Duo</th><th>Goals together</th></tr></thead><tbody>'+
+      D.duos.map(function(d){var a=esc(short(d.p[0])), b=esc(short(d.p[1])); return '<tr><td class="pl">'+esc(d.p[0])+' &amp; '+esc(d.p[1])+'<div class="sub" style="font-weight:400;white-space:normal">'+a+' set up '+b+' '+d.ab+', '+b+' set up '+a+' '+d.ba+'</div></td><td class="num">'+d.n+'</td></tr>'}).join('')+
+      '</tbody></table></div><p class="note">Set up means an assist on the other player’s goal. Two players can be together on a goal without either setting up the other (both assists on a third player’s goal).</p></div>'+
+    '<div class="card"><h3>Top trios</h3><p class="sub" style="margin:0 0 8px">The same three players on one goal (scorer plus both assists).</p>'+
+      '<div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Trio</th><th>Goals</th></tr></thead><tbody>'+
+      D.trios.map(function(t){return '<tr><td class="pl">'+t.p.map(esc).join(', ')+'<div class="sub" style="font-weight:400;white-space:normal">Scored by '+Object.keys(t.sc).map(function(k){return esc(short(k))+' '+t.sc[k]}).join(', ')+'</div></td><td class="num">'+t.n+'</td></tr>'}).join('')+
+      '</tbody></table></div><p class="note">CMHA does not publish lines, so these come from goals only. A good line that rarely scores will not show up here, and goals are a small sample.</p></div>'+
    '</div>'+
    '<div class="card" style="margin-top:16px"><h3>Goals and assists by player</h3><div class="legend"><span><i class="sw" style="background:var(--accent)"></i>Goals</span><span><i class="sw" style="background:var(--heat)"></i>Primary assists</span><span><i class="sw" style="background:'+G2+'"></i>Secondary assists</span></div><div class="bars">'+pb+'</div></div>';
   $('#v-connections').addEventListener('click',function(e){var b=e.target.closest('[data-m]'); if(!b)return; mode=b.getAttribute('data-m');
@@ -436,6 +451,18 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
   var arenas=[]; D.sched.forEach(function(s){if(s.res&&arenas.indexOf(s.arena)<0)arenas.push(s.arena)});
   function hr(m){var h=+m[1]; var pm=m[3]; if(pm==='PM'&&h!==12)h+=12; return h+ +m[2]/60}
   function startH(s){var m=s.time.match(/(\d+):(\d+) (AM|PM)/); return hr([0,m[1],m[2],m[3]])}
+  var st=D.story;
+  function wl(o){return o.w+'-'+o.l}
+  var storyRows=[['Trailing after the 1st period',st.trail1],['Trailing after the 2nd period',st.trail2],['Trailed at some point',st.trailAny],['We scored first',st.first],['Opponent scored first',st.oppFirst]].map(function(r){
+    return '<tr><td class="pl">'+r[0]+'</td><td>'+wl(r[1])+'</td></tr>'}).join('');
+  var storyNote=(st.comeback?'Biggest comeback: won after trailing by '+st.comeback.by+' (game '+st.comeback.n+' vs '+esc(st.comeback.opp)+', '+st.comeback.gf+'-'+st.comeback.ga+'). ':'No comeback wins yet. ')+
+    (st.blown?'Biggest lead given up: lost after leading by '+st.blown.by+' (game '+st.blown.n+' vs '+esc(st.blown.opp)+', '+st.blown.gf+'-'+st.blown.ga+').':'We have not lost a game we led.');
+  function top3(key){var all=D.players.filter(function(p){return p[key]>0}).sort(function(a,b){return b[key]-a[key]||a.name.localeCompare(b.name)});
+    var cut=all.length>3?all[2][key]:0, arr=all.filter(function(p,i){return i<3||p[key]>=cut}).slice(0,6);
+    return arr.length?'<ol class="rank">'+arr.map(function(p){return '<li><span>'+esc(p.name)+'</span><span class="n">'+p[key]+'</span></li>'}).join('')+'</ol>':'<p class="sub">None yet.</p>'}
+  var clutchCard=[['Game-winning goals','gwg'],['Go-ahead goals','goa'],['Tying goals','tie']].map(function(c){return '<h4 style="margin:10px 0 4px;font-size:.95rem;color:var(--muted)">'+c[0]+'</h4>'+top3(c[1])}).join('');
+  var penRows=D.penTypes.map(function(r){return '<tr><td class="pl">'+esc(r.inf)+'</td><td>'+r.T+'</td><td>'+r.O+'</td></tr>'}).join('');
+  var penTop=(function(){var m=D.penTypes.slice().sort(function(a,b){return b.T-a.T})[0]; return m?esc(m.inf).toLowerCase()+' ('+m.T+')':'none'})();
   var sp=D.spec;
   $('#v-trends').innerHTML='<h2>Trends</h2><p class="lede">Where goals come from and where they go.</p>'+
    '<div class="grid g2">'+
@@ -445,9 +472,18 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
      '<div class="tile"><b>'+sp.ppF+'-'+sp.ppA+'</b><span>Power-play goals, for and against</span></div>'+
      '<div class="tile"><b>'+sp.shF+'-'+sp.shA+'</b><span>Shorthanded goals, for and against</span></div>'+
      '<div class="tile"><b>'+sp.penF+'-'+sp.penA+'</b><span>Penalties, ours and theirs</span></div>'+
-     '<div class="tile"><b>'+(sp.penF*2)+'</b><span>Our penalty minutes</span></div></div>'+
-     '<p class="note">Counts come from the '+nSum+' game summaries.</p></div>'+
+     '<div class="tile"><b>'+pct(sp.pkN-sp.pkGA,sp.pkN)+'</b><span>Penalty kill: '+(sp.pkN-sp.pkGA)+' of '+sp.pkN+' killed</span></div>'+
+     '<div class="tile"><b>'+pct(sp.ppG,sp.ppN)+'</b><span>Power play: '+sp.ppG+' goals on '+sp.ppN+' chances</span></div>'+
+     '<div class="tile"><b>'+mmss(sp.pkSec)+' / '+mmss(sp.ppSec)+'</b><span>Time shorthanded and on the power play</span></div></div>'+
+     '<p class="note">Counts come from the '+nSum+' game summaries. Penalties taken by both teams at the same moment are left out, because neither side gets a power play. A power-play goal ends the penalty, so time shorthanded stops at the goal.</p></div>'+
    '</div>'+
+   '<div class="grid g2" style="margin-top:16px">'+
+    '<div class="card"><h3>Comebacks</h3><div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Situation</th><th>W-L</th></tr></thead><tbody>'+
+      storyRows+'</tbody></table></div><p class="note">'+storyNote+'</p></div>'+
+    '<div class="card"><h3>Clutch</h3>'+clutchCard+'<p class="note">Game-winning goals count only in wins. A goal that ties or takes the lead counts even if we went on to lose.</p></div>'+
+   '</div>'+
+   '<div class="card" style="margin-top:16px"><h3>Penalties by type</h3><div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Infraction</th><th>Ours</th><th>Theirs</th></tr></thead><tbody>'+
+      penRows+'</tbody></table></div><p class="note">Every penalty in the summaries, grouped by the infraction CMHA lists. Our most common: '+penTop+'.</p></div>'+
    '<div class="grid g2" style="margin-top:16px">'+
     '<div class="card"><h3>Record splits</h3><div class="tablewrap" style="border:0"><table><thead><tr><th>Split</th><th>W-L</th><th>GF-GA</th><th>Diff</th></tr></thead><tbody>'+
       row('Home',rec(function(s){return s.ha==='H'}))+row('Away',rec(function(s){return s.ha==='A'}))+
