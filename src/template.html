@@ -375,7 +375,7 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
    '<div class="grid g2" style="margin-top:20px">'+
     '<div class="card"><h3>Top duos</h3><p class="sub" style="margin:0 0 8px">Goals where both players were on the scoresheet together, as scorer or assist, and who set up whom.</p>'+
       '<div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Duo</th><th>Goals together</th></tr></thead><tbody>'+
-      D.duos.map(function(d){var a=esc(short(d.p[0])), b=esc(short(d.p[1])); return '<tr><td class="pl">'+esc(d.p[0])+' &amp; '+esc(d.p[1])+'<div class="sub" style="font-weight:400;white-space:normal">'+a+' set up '+b+' '+d.ab+', '+b+' set up '+a+' '+d.ba+'</div></td><td class="num">'+d.n+'</td></tr>'}).join('')+
+      D.duos.map(function(d){var a=esc(short(d.p[0])), b=esc(short(d.p[1])); return '<tr><td class="pl">'+esc(d.p[0])+' &amp; '+esc(d.p[1])+'<div class="sub" style="font-weight:400;white-space:normal">'+a+' set up '+b+' '+d.ab+', '+b+' set up '+a+' '+d.ba+(d.n-d.ab-d.ba>0?', both assisted on another player’s goal '+(d.n-d.ab-d.ba):'')+'</div></td><td class="num">'+d.n+'</td></tr>'}).join('')+
       '</tbody></table></div><p class="note">Set up means an assist on the other player’s goal. Two players can be together on a goal without either setting up the other (both assists on a third player’s goal).</p></div>'+
     '<div class="card"><h3>Top trios</h3><p class="sub" style="margin:0 0 8px">The same three players on one goal (scorer plus both assists).</p>'+
       '<div class="tablewrap" style="border:0"><table><thead><tr><th class="l">Trio</th><th>Goals</th></tr></thead><tbody>'+

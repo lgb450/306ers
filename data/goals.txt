@@ -188,3 +188,27 @@
 15969|T|3rd|8:56|Drew Anholt|4|Mike Leibel/Adam Lamoureux|
 15969|T|3rd|5:10|Mike Leibel|10|Paul Sonntag/Taylor Anderson|
 15969|T|3rd|2:30|Mike Leibel|11||
+15992|T|1st|16:54|Michael Kesslering|6|Adam Lamoureux/Matt Stephens|
+15992|O|1st|15:41|Zak Wild|3|Tim Robinson|
+15992|O|1st|0:55|Zak Wild|4||
+15992|T|2nd|16:51|Vaughn Labelle|12|Kolton Jordison/Ryan Matthyssen|
+15992|T|2nd|12:08|Michael Kesslering|7|Kyle Haugrud|
+15992|T|2nd|3:15|Taylor Anderson|10|Vaughn Labelle/Matt Stephens|
+15992|T|2nd|2:31|Kyle Haugrud|10|Kenton Haugrud|
+15992|T|2nd|2:01|Adam Lamoureux|8||
+15992|T|3rd|11:33|Michael Kesslering|8|Vaughn Labelle/Kenton Haugrud|
+15992|O|3rd|9:39|Jason Cruickshank|3|Billy Wildman/Brandin Kiist|
+15992|T|3rd|2:34|Kyle Haugrud|11|Kenton Haugrud|
+16000|T|1st|19:45|Chris Mills|1|Adam Durham/Michael Kesslering|
+16000|T|1st|18:35|Taylor Anderson|11|Kolton Jordison/Vaughn Labelle|
+16000|O|1st|8:12|Kyle Thompson|10|Joel Manson|
+16000|O|1st|2:26|Zack Breckenridge|6|Clifton O'Brien/Ajay Mattu|
+16000|T|2nd|17:35|Adam Durham|11||PPG
+16000|O|2nd|17:25|Seamus Boyd|3|Zack Breckenridge/Kurtis Ruhl|
+16000|O|2nd|15:04|Chris Goodall|2|Ajay Mattu/Zack Breckenridge|PPG
+16000|T|2nd|13:54|Bryce Schneider|4|Adam Durham/Chris Mills|
+16000|O|2nd|13:19|Michael Balchand|6|Kurtis Ruhl|
+16000|O|2nd|12:57|Clifton O'Brien|6|Kyle Thompson/Zack Breckenridge|
+16000|T|2nd|9:53|Adam Durham|12|Bryce Schneider/Kyle Haugrud|
+16000|O|2nd|8:21|Kyle Thompson|11|Ajay Mattu/Kurtis Ruhl|
+16000|O|2nd|1:18|Joel Manson|8|Kurtis Ruhl/Kyle Thompson|
