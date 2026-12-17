@@ -55,7 +55,7 @@ for nm, r in roster.items():
         else:
             break
     players.append(dict(name=nm, num=r["num"], gp=r["gp"], g=r["g"], a=r["a"], pts=r["pts"], pp=r["pp"], sh=r["sh"], pim=r["pim"],
-                        a1=A1[nm], a2=A2[nm], ug=UG[nm], by=v, gby=gs, streak=streak, since=(since if r["g"] else None), last5=sum(v[-5:])))
+                        a1=A1[nm], a2=A2[nm], ug=UG[nm], by=v, gby=gs, streak=streak, since=(since if r["g"] else None), last5=sum(v[-5:]), last6=sum(v[-6:])))
 
 # ---- assist matrix: passer>scorer -> [primary, secondary]
 inv = Counter()

@@ -53,3 +53,7 @@
 16000|2nd|4:51|Nicholas Fabbro-Swizdaryk|High-Sticking|2:00
 16000|2nd|0:21|Bryce Schneider|Tripping|2:00
 16000|3rd|4:28|Nicholas Fabbro-Swizdaryk|Interference|2:00
+16019|1st|14:08|Drew Anholt|Tripping|2:00
+16019|2nd|9:04|Lee Brown|Tripping|2:00
+16019|2nd|6:05|Drew Anholt|Interference|2:00
+16019|3rd|7:10|Mike Leibel|Interference|2:00

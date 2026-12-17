@@ -212,3 +212,14 @@
 16000|T|2nd|9:53|Adam Durham|12|Bryce Schneider/Kyle Haugrud|
 16000|O|2nd|8:21|Kyle Thompson|11|Ajay Mattu/Kurtis Ruhl|
 16000|O|2nd|1:18|Joel Manson|8|Kurtis Ruhl/Kyle Thompson|
+16019|O|1st|17:52|Ryan Taylor|1|Connor Merritt/Frankie Grzenda|
+16019|T|1st|5:17|Lee Brown|1|Mike Leibel|
+16019|T|1st|1:21|Adam Durham|13|Taylor Anderson/Lee Brown|
+16019|T|2nd|15:21|Adam Lamoureux|9|Kyle Haugrud|
+16019|O|2nd|11:48|Dylan Salter|10|Logan Gabel|
+16019|T|2nd|10:30|Vaughn Labelle|13|Darryl Folkerson/Kolton Jordison|
+16019|O|2nd|8:10|Dennis Clark|7|Danny Arnold|PPG
+16019|O|2nd|7:48|Nolan Kwasney|2|Frankie Grzenda/Samuel Reid|
+16019|O|2nd|5:59|Dennis Clark|8|Dylan Salter|PPG
+16019|O|2nd|5:07|Logan Gabel|15|Danny Arnold|
+16019|T|3rd|0:47|Lee Brown|2|Mike Leibel|

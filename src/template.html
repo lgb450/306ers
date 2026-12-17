@@ -236,11 +236,12 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
   var nx = upcoming[0] || null;
   var h2h = nx ? played.filter(function(s){return s.opp===nx.opp}) : [];
   var h2hTxt = h2h.length ? h2h.map(function(s){return '<span class="pill '+s.res+'">'+s.res+'</span> '+s.gf+'-'+s.ga+' on '+dshort(s.date)}).join(' &nbsp; ') : 'First meeting this season';
+  var last6g=played.slice(-6), lastW=last6g.filter(function(s){return s.res==='W'}).length, lastL=last6g.length-lastW;
   var recent = played.slice(-6).reverse().map(function(s){
     return '<div class="g"><small>'+dshort(s.date)+' '+(s.ha==='H'?'vs':'@')+' '+esc(s.opp)+'</small><b><span class="pill '+s.res+'">'+s.res+'</span> '+s.gf+'-'+s.ga+'</b></div>'}).join('');
   function top(key,n){return P.slice().sort(function(a,b){return b[key]-a[key]||b.pts-a.pts}).slice(0,n)}
   function list(arr,key){return '<ol class="rank">'+arr.map(function(p){return '<li><span>'+esc(p.name)+'</span><span class="n">'+p[key]+'</span></li>'}).join('')+'</ol>'}
-  var hot = P.filter(function(p){return p.gp>0}).slice().sort(function(a,b){return b.last5-a.last5||b.pts-a.pts}).slice(0,5);
+  var hot = P.filter(function(p){return p.gp>0}).slice().sort(function(a,b){return b.last6-a.last6||b.pts-a.pts}).slice(0,5);
   var awards = buildAwards();
   $('#v-overview').innerHTML =
    '<h2>Where we stand</h2><p class="lede">'+winLossLine()+'</p>'+
@@ -250,7 +251,7 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
       '<div style="margin-top:8px"><span class="sub">Earlier this season:</span> '+h2hTxt+'</div>'+
       (nx.gid?'<div style="margin-top:8px"><a href="https://cmhahockey.com/game/'+nx.gid+'/preview" rel="noopener">CMHA game preview</a></div>':'')+'</div>'
      :'<div class="card next"><h3>Next game</h3><div class="big">Season complete</div><div class="when">No games left on the schedule.</div></div>')+
-    '<div class="card"><h3>Last six</h3><div class="strip">'+recent+'</div></div>'+
+    '<div class="card"><h3>Last six <span class="sub" style="letter-spacing:0;text-transform:none;font-weight:600">· '+lastW+' W and '+lastL+' L</span></h3><div class="strip">'+recent+'</div></div>'+
    '</div>'+
    '<div class="grid g3" style="margin-top:16px">'+
     '<div class="card"><h3><a class="jump" href="#player-stats" data-sort="pts">Points</a></h3>'+list(top('pts',5),'pts')+'</div>'+
@@ -258,8 +259,8 @@ addEventListener('hashchange',function(){route();scrollTo(0,0)}); route();
     '<div class="card"><h3><a class="jump" href="#player-stats" data-sort="a">Assists</a></h3>'+list(top('a',5),'a')+'</div>'+
    '</div>'+
    '<div class="grid g2" style="margin-top:16px">'+
-    '<div class="card"><h3>So hot right now 🔥</h3><p class="sub" style="margin:0 0 8px">Points over the last five games with a game summary.</p><ol class="rank">'+
-      hot.map(function(p){return '<li><span>'+esc(p.name)+' <span class="sub">'+p.by.slice(-5).join(' · ')+'</span></span><span class="n">'+p.last5+'</span></li>'}).join('')+'</ol></div>'+
+    '<div class="card"><h3>So hot right now 🔥</h3><p class="sub" style="margin:0 0 8px">Points over the last six games with a game summary.</p><ol class="rank">'+
+      hot.map(function(p){return '<li><span>'+esc(p.name)+' <span class="sub">'+p.by.slice(-6).join(' · ')+'</span></span><span class="n">'+p.last6+'</span></li>'}).join('')+'</ol></div>'+
     '<div class="card"><h3>Season awards</h3><ul class="plain">'+awards.map(function(a){return '<li style="padding:6px 0;border-top:1px solid var(--line)"><b>'+a[0]+'</b> '+a[1]+'</li>'}).join('')+'</ul></div>'+
    '</div>';
   $('#v-overview').addEventListener('click',function(e){var a=e.target.closest('a[data-sort]'); if(a&&D.setSort)D.setSort(a.getAttribute('data-sort'))});
